@@ -1,0 +1,13 @@
+main: me.August.Magic.Main
+name: Magic
+version: 1.0.0
+description: Adds magic!
+api-version: '1.20'
+author: August Druzgal
+# commands:
+#  helloworld:
+#   description: Test command to see if the plugin is functional
+#   usage: "Usage: /<command>"
+#  testwand:
+#   description: Test command to see if the spell binding code is functional
+#   usage: "Usage: /<command>"
